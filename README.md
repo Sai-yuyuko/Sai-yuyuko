@@ -6,6 +6,7 @@ Off-screen: rhythm games, photography, pour-over coffee, and cooking.
 🌐 Homepage: [saigyouji.me](https://saigyouji.me/) · 🗺️ Angya Map: [saigyouji.me/travel.html](https://saigyouji.me/travel.html) · ✉️ `uuz@saigyouji.me`
 
 ### VRChat Tools
+- [VRC-Darkroom](https://github.com/Sai-yuyuko/VRC-Darkroom) — CPU-only background darkroom & SteamVR left-hand wrist overlay for VRChat photography with Adaptive Airy v3.7 color grading, VRCX frames, and privacy-safe exports (Python / NumPy / OpenVR / WebView2).
 - [vrchat-whisper-osc](https://github.com/Sai-yuyuko/vrchat-whisper-osc) — Offline Faster-Whisper ASR & UTF-16-safe VRChat OSC chatbox captioning tool (Python / CUDA / Tkinter).
 - [VRChatCaptureTranslator](https://github.com/Sai-yuyuko/VRChatCaptureTranslator) — Lightweight SteamVR & Windows OCR overlay for instant JP/EN-to-ZH text translation (C# / .NET).
 
